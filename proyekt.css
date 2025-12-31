@@ -1,0 +1,325 @@
+.ota1 a{
+    text-decoration: none;
+   margin: 1rem; 
+   color: white;
+}
+.ota2{
+    margin-left: 900px;  
+}
+.ota1 .button{
+    width: 100px;
+    height: 40px;
+    background-color: rgb(235, 91, 39);
+    border: none;
+    color: white;
+}
+.button2{
+        height: 40px;
+border: 2px solid wheat;
+}
+.otabutton{
+    margin-left: 630px; 
+}
+.otabutton button{
+    margin-right: 22px;
+}
+.ota1{
+   background-image: url("./bir\ narsa.jpg"); 
+   height: 730px;
+}
+h1{
+ margin-top: 200px;
+ color: white;
+ text-align: center;
+ margin-bottom: 36px;
+}
+ p{
+ color: white;
+ text-align: center;
+ margin-bottom: 32px;
+ }
+
+
+
+
+
+
+.ota4{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+ .ota4 img{
+width: 479px;
+height: 681px;
+margin-right: 100px;
+margin-top: 70px;
+ }
+ .ota5 h1{
+    color: black;
+    margin-left: 50px;
+    margin-top: 0;
+   font-size: 40px;
+   text-align: left;
+   margin-bottom: 0;
+   font-weight: 400;
+   font-family: Barlow, sans-serif;
+ }
+ .ota5 p{
+    color: black;
+    margin-left: 50px;
+   text-align: left;
+
+ }
+.dunyo h1{
+   color: black;
+   margin: 1rem;
+   text-align: left;
+   font-size: 50px;
+    font-weight: 400;
+   font-family: Barlow, sans-serif;
+
+}
+.dunyo{
+   display: flex;
+   justify-content: flex-start;
+   align-items: center;
+   padding: 2rem;
+}
+.about{
+    margin-top: 50px;
+    margin-left: 50px;
+    height: 50px;
+    border: 2px solid black;
+    background-color: transparent;
+}
+.dunyo h1 span{
+    color: #FF4D01;
+}
+
+
+
+
+
+.kompaniya h2{
+    font-size: 48px;
+ font-family: Barlow, sans-serif;
+ margin-left: 150px;
+ }
+ .kompaniya{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 200px;
+ }
+ .bitta{
+    padding-top: 95px;
+padding-right: 150px;
+ }
+ .get{
+    height: 50px;
+    width: 110px;
+    background-color: #FF4D01;
+    color: white;
+    border: none;
+ }
+ .browse{
+    height: 50px;
+    width: 130px;
+    border: 2px solid black;
+    background-color: transparent;
+    
+ }
+ .ikkita h3{
+    font-size: 34px;
+ }
+ .ikkita p{
+    color: black;
+    font-size: 15px;
+    margin-right: 1200px;
+     text-align: left;
+ }
+.ikkita {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  margin-top: 90px;
+}
+
+.card {
+  flex: 1 1 calc(33.333% - 40px);
+  max-width: calc(33.333% - 40px);
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.card img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.card p {
+  width: 100%;
+  line-height: 1.4;
+  word-break: normal;
+  white-space: normal;
+}
+
+
+
+.taxta{
+   background-image: url('./taxta.png');
+    height: 520px;
+   
+}
+.taxta h2{
+    font-size: 40px;
+    margin-left: 200px;
+     padding-top: 140px;
+   
+}
+.taxta p{
+    color: black;
+    margin-right: 850px;
+    margin-left: 190px;
+}
+.kapalak{
+    background-color: #FF4D01;
+    color: white;
+    border: none;
+    height: 55px;
+     width: 130px;
+     margin-left: 200px;
+     margin-right: 12px;
+}
+.kapalak1{
+    height: 55px;
+    width: 130px;
+    border: 2px solid black;
+    background-color: transparent;
+}
+
+
+
+
+.over{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 150px;
+}
+  .over1{
+   padding-right: 500px;
+   padding-top: 30px;
+  }
+.over img{
+    width: 450px;
+    height: 500px;
+    margin-top: 150px;
+}
+.over h1{
+    font-size: 40px;
+    text-align: left;
+    color: black;
+}
+.over p{
+    color: rgb(112, 109, 109);
+    text-align: left;
+}
+.hh span{
+   color: #ff4d00;
+}
+.over1 .hh{
+    color: black;
+}
+.for p{
+    color: grey;
+    text-align: left;
+}
+.for h1{
+    color: black;
+    text-align: left;
+    margin-top: 0;
+}
+.for span{
+    color: #ff4d00;
+}
+.for{
+    display: flex;
+    justify-content: space-between;
+}
+.for1 img{
+margin-right: 200px;   
+width: 534px;
+height: 534px;
+}
+.for0 {
+    padding-left: 150px;
+}
+.for2{
+    display: flex;
+    justify-content: space-between;
+}
+.for h2{
+    font-size: 40px;
+}
+
+.yoz h1{
+    color: black;
+    text-align: left;
+    font-size: 40px;
+}
+.yoz{
+    display: flex;
+    justify-content: space-between;
+}
+.yoz1{
+    color: white;
+    background-color: #ff4d00;
+    border: none;
+    height: 50px;
+    width: 100px;
+    margin-top: 250px;
+}
+.yoz2{
+    background-color: transparent;
+    border: 2px solid black;
+    height: 50px;
+     margin-top: 250px;
+    
+}
+.yoz3{
+  margin-left: 150px;
+ 
+}
+.yoz3 img{
+    margin-right: 50px;
+}
+.yoz4{
+    background-color: transparent;
+    border: 2px solid black;
+    width: 50px;
+    height: 40px;
+    margin-right: 20px;
+}
+.yoz5{
+     width: 52px;
+    height: 45px;
+    background-color: #ff4d00;
+    margin-top: 2px;
+   
+}
+.yozo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+    margin-top: 40px;
+    margin-right: 220px;
+}
